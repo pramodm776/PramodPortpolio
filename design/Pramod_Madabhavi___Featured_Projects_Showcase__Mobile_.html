@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pramod Madabhavi — Featured Projects Showcase (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="42e92723b2b18345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#07070A',
+        'on-surface': '#FAFAFA',
+        'surface-container': '#101016',
+        'on-surface-container': '#FAFAFA',
+        'surface-container-high': '#171721',
+        'on-surface-container-high': '#FAFAFA',
+        'surface-container-lowest': '#040406',
+        'on-surface-container-lowest': '#FAFAFA',
+        'on-surface-variant': '#A3A3B2',
+        'outline': '#2A2A3B',
+        'outline-variant': '#1B1B28',
+        'accent-purple': '#B84DFF',
+        'on-accent-purple': '#07070A',
+        'accent-purple-deep': '#7E22CE',
+        'on-accent-purple-deep': '#FAF5FF',
+        'accent-purple-container': '#2A0845',
+        'on-accent-purple-container': '#F0D9FF',
+        'electric-blue': '#FF3D8B',
+        'on-electric-blue': '#07070A',
+        'electric-blue-container': '#4A0423',
+        'on-electric-blue-container': '#FFD6E7',
+        'cyan': '#D4FF00',
+        'on-cyan': '#07070A',
+        'cyan-container': '#263000',
+        'on-cyan-container': '#ECFF80',
+        'success': '#10B981',
+        'on-success': '#07070A',
+        'warning': '#F59E0B',
+        'on-warning': '#07070A',
+        'error': '#FF5449',
+        'on-error': '#07070A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'interactive-hover': '150ms',
+        'panel-reveal': '450ms',
+        'nav-transition': '250ms',
+      },
+      transitionDelay: {
+        'interactive-hover': '0ms',
+        'panel-reveal': '0ms',
+        'nav-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'interactive-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'nav-transition': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .lab-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(42, 42, 59, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(42, 42, 59, 0.25) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+  <!-- Global Interactive Cursor-Reactive Particle Field -->
+  <canvas id="global-bg-particles" class="fixed inset-0 w-full h-full block pointer-events-none z-0" aria-hidden="true"></canvas>
+
+  <!-- Compact Floating Mobile Navigation (Shell Parity) -->
+  <header class="fixed top-sm left-0 right-0 z-40 px-md">
+    <nav aria-label="Mobile Navigation" class="flex items-center justify-between px-md py-sm rounded-full bg-surface-container/90 backdrop-blur-md border border-outline">
+      <a href="../portfolio-mobile/PortfolioMobile.html#home" class="flex items-center gap-xs">
+        <span class="w-2 h-2 rounded-full bg-cyan"></span>
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">PRAMOD.M</span>
+      </a>
+
+      <div class="flex items-center gap-xs">
+        <a href="mailto:pramodmadabhavi1418@gmail.com?subject=Resume%20Request" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-body text-label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">description</span>
+          <span data-design-text-token="label-md">Resume</span>
+        </a>
+        <a href="../portfolio-mobile/PortfolioMobile.html#home" aria-label="Back to Portfolio" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container-high text-on-surface border border-outline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="relative z-10 min-h-screen lab-grid-bg pt-3xl pb-3xl px-md flex flex-col gap-xl">
+    <!-- Header -->
+    <section class="flex flex-col gap-md pt-md pb-md border-b border-outline-variant">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">SELECTED ENGINEERING // CASE STUDIES</span>
+      <h1 data-design-text-token="display-xl-mobile" class="font-display text-display-xl-mobile text-on-surface text-balance">
+        Things I&#39;ve <span class="bg-gradient-to-r from-accent-purple via-electric-blue to-cyan bg-clip-text text-transparent">Built.</span>
+      </h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+        AI systems, RAG pipelines, and predictive ML applications engineered from scratch.
+      </p>
+
+      <!-- Filter Chips -->
+      <div class="flex flex-wrap gap-xs" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true" class="filter-chip px-md py-xs rounded-full bg-accent-purple text-on-accent-purple border border-accent-purple font-label text-label-sm">All</button>
+        <button type="button" data-filter="rag" aria-pressed="false" class="filter-chip px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-sm">RAG</button>
+        <button type="button" data-filter="agentic" aria-pressed="false" class="filter-chip px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-sm">Agentic AI</button>
+        <button type="button" data-filter="ml" aria-pressed="false" class="filter-chip px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-sm">ML</button>
+        <button type="button" data-filter="progress" aria-pressed="false" class="filter-chip px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-sm">In Progress</button>
+      </div>
+    </section>
+
+    <!-- Project 01 -->
+    <article data-category="rag" class="project-item group relative overflow-hidden p-lg rounded-xl bg-surface-container/90 backdrop-blur-md border border-outline transition-all duration-300 hover:border-accent-purple hover:shadow-[0_18px_40px_-14px_rgba(184,77,255,0.28)] flex flex-col gap-md">
+      <div class="relative rounded-lg overflow-hidden border border-outline bg-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQkVsjfsbpWgl27WvaVTkuT2WQMs_jT5W1uBCJM6A2eKf0w9gI9kyxVcitqCqIB75Mx1_bC284MvmbbehYEr5euQi1M88ckQDcoNKg1s9_x1fzAT1TEG2FWlFwx82yJClg8xFH7vG_tZuKVhMGZune4xudHMqETKSV6s7gjcoKC2qybnaeqgUwHAbmkY4VNrgb6FkD2Mawagw5cI8BhGrnTntmydmdCqQOzOaxA4NQ21R_XbTO2hDE2qiu0w" alt="EarningsIQ preview" class="w-full aspect-video object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-stitch-original-src="da8b9070f4fbfcef===../../images/earningsiq_preview.jpg">
+        <div class="pointer-events-none absolute top-sm left-sm px-sm py-xs rounded-full bg-surface-container/85 backdrop-blur-md border border-cyan/50 flex items-center gap-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">BUILD 01 // RAG 3D</span>
+        </div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan">PROJECT 01 // RAG | LLMs</span>
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">EarningsIQ — AI-Powered Earnings Call Analyzer</h2>
+      <span data-design-text-token="label-sm" class="self-start px-md py-xs rounded-full bg-cyan-container text-on-cyan-container font-label text-label-sm tabular-nums">96.67% Hit Rate@5 · 0.86 MRR@5</span>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+        End-to-end RAG application allowing users to query financial earnings call PDFs and receive context-grounded answers with company, quarter, and page-level citations.
+      </p>
+      <div class="flex flex-wrap gap-xs">
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Python</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">FastAPI</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">FAISS</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Gemini API</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">AWS</span>
+      </div>
+      <div class="flex gap-sm pt-sm border-t border-outline-variant">
+        <a href="../portfolio-mobile/PortfolioMobile.html#contact" class="flex-1 inline-flex items-center justify-center gap-xs px-md py-sm rounded-DEFAULT bg-accent-purple text-on-accent-purple font-body text-label-lg transition duration-interactive-hover hover:bg-cyan hover:text-on-cyan">Live Demo</a>
+        <a href="https://github.com/pramodm776" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-xs px-md py-sm rounded-DEFAULT bg-surface-container-high text-on-surface border border-outline font-body text-label-lg transition duration-interactive-hover hover:border-cyan hover:text-cyan">GitHub</a>
+      </div>
+    </article>
+
+    <!-- Project 02 -->
+    <article data-category="agentic" class="project-item group relative overflow-hidden p-lg rounded-xl bg-surface-container/90 backdrop-blur-md border border-outline transition-all duration-300 hover:border-electric-blue hover:shadow-[0_18px_40px_-14px_rgba(255,61,139,0.28)] flex flex-col gap-md">
+      <div class="relative rounded-lg overflow-hidden border border-outline bg-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdMgqvDW3aI1dq9IWHAhSj9pHMSv4BeZYyg-YYXtLoKNMShRMKiC5YY7_9cHmXf2YGtosiLALVcyHMmwaIS6OGyrTcE0KIJuk8yDO8UJZJNcCJOwL15fskIS5YHXPvtQobJ_yo5twLuIWgf03Q52lwXr4en7Ix3-i_4G4y6rp5CQN9e77DMWpUnoErrhOtITQ-9EYAs-okNQFveUj662uKuRPYnDhHVYtmNiphzMIdTD3yqPN5PNEWy5F8" alt="SkillPath AI preview" class="w-full aspect-video object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-stitch-original-src="380d6c865790fff8===../../images/skillpath_preview.jpg">
+        <div class="pointer-events-none absolute top-sm left-sm px-sm py-xs rounded-full bg-surface-container/85 backdrop-blur-md border border-electric-blue/50 flex items-center gap-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-electric-blue animate-pulse"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-blue uppercase">BUILD 02 // AGENTIC 3D</span>
+        </div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-blue">PROJECT 02 // Runner-Up Kurukshetra Hackathon</span>
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">SkillPath AI — Skill Gap Analyzer</h2>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+        Compares job descriptions with GitHub repository and commit evidence to identify missing technical skills and recommend personalized learning priorities.
+      </p>
+      <div class="flex flex-wrap gap-xs">
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Python</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">FastAPI</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">SQLite</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">GitHub REST API</span>
+      </div>
+      <a href="https://github.com/pramodm776" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-xs px-md py-sm rounded-DEFAULT bg-surface-container-high text-on-surface border border-outline font-body text-label-lg transition duration-interactive-hover hover:border-electric-blue hover:text-electric-blue">GitHub</a>
+    </article>
+
+    <!-- Project 03 -->
+    <article data-category="ml" class="project-item group relative overflow-hidden p-lg rounded-xl bg-surface-container/90 backdrop-blur-md border border-outline transition-all duration-300 hover:border-cyan hover:shadow-[0_18px_40px_-14px_rgba(212,255,0,0.22)] flex flex-col gap-md">
+      <div class="relative rounded-lg overflow-hidden border border-outline bg-surface-container-lowest">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOhIBGp8augAljaEk-vFxoT-PCPZDxOvPEcCgety4n8xQHkY2RqrhiM1c_UeQJ5CqkdddGLXwKSjCJCAFJuijApmj_Mz46QQxCHo2N3OQVg1ftF3R4PaFMqLm3wvy9yeKMwTiiLJK5uIFSq-sTinFi6drPzvZwL7STQDvNkC1FGp157sTGwIHqAQRQJOCfUHlAhnjhgLTa0bwl4P0nVD8K3U0DM1WUNZzx1sB437AvuGlA_Jznysl0HEOThQ" alt="Forest Fire Risk Predictor preview" class="w-full aspect-video object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-stitch-original-src="4e7068ca4c731e39===../../images/forestfire_preview.jpg">
+        <div class="pointer-events-none absolute top-sm left-sm px-sm py-xs rounded-full bg-surface-container/85 backdrop-blur-md border border-cyan/50 flex items-center gap-xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">BUILD 03 // ML 3D</span>
+        </div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan">PROJECT 03 // Machine Learning</span>
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Forest Fire Risk Predictor</h2>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+        Machine learning web application predicting forest fire risk using nine environmental parameters and a trained Ridge Regression model.
+      </p>
+      <div class="flex flex-wrap gap-xs">
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Python</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Flask</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Scikit-learn</span>
+        <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Pandas</span>
+      </div>
+      <a href="../portfolio-mobile/PortfolioMobile.html#contact" class="w-full inline-flex items-center justify-center gap-xs px-md py-sm rounded-DEFAULT bg-accent-purple text-on-accent-purple font-body text-label-lg transition duration-interactive-hover hover:bg-cyan hover:text-on-cyan">Live Demo</a>
+    </article>
+
+    <!-- Project 04 -->
+    <article data-category="progress" class="project-item p-lg rounded-xl bg-surface-container-lowest/90 backdrop-blur-md border border-dashed border-outline transition-all duration-300 hover:border-cyan/60 flex flex-col gap-sm">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">PROJECT 04</span>
+        <span data-design-text-token="label-sm" class="px-sm py-xs rounded-full bg-cyan-container text-on-cyan-container font-label text-label-sm">In Progress</span>
+      </div>
+      <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Gourmet — Currently in Development</h2>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">[Editable placeholder for description, screenshots, stack, and GitHub URL.]</p>
+    </article>
+  </main>
+
+  <!-- Footer (Shell Parity) -->
+  <footer class="relative z-10 py-lg px-md border-t border-outline-variant bg-surface-container-lowest text-center flex flex-col gap-xs">
+    <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Designed &amp; Built by Pramod Madabhavi</span>
+    <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan">Building Intelligence. Creating What&#39;s Next.</span>
+  </footer>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var items = document.querySelectorAll('.project-item');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.classList.remove('bg-surface-container-high', 'text-on-surface', 'border-outline');
+              c.classList.add('bg-accent-purple', 'text-on-accent-purple', 'border-accent-purple');
+            } else {
+              c.classList.remove('bg-accent-purple', 'text-on-accent-purple', 'border-accent-purple');
+              c.classList.add('bg-surface-container-high', 'text-on-surface', 'border-outline');
+            }
+          });
+          items.forEach(function (item) {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.removeAttribute('hidden');
+            } else {
+              item.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      var bgCanvas = document.getElementById('global-bg-particles');
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (bgCanvas) {
+        var bgCtx = bgCanvas.getContext('2d');
+        var bgW = window.innerWidth || 390;
+        var bgH = window.innerHeight || 844;
+        var pointer = { x: -9999, y: -9999, active: false, hovering: false };
+        var bgColors = ['#B84DFF', '#D4FF00', '#FF3D8B', '#A3A3B2'];
+        var bgParticles = [];
+
+        function resizeBg() {
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          bgW = Math.max(280, window.innerWidth || 390);
+          bgH = Math.max(480, window.innerHeight || 844);
+          bgCanvas.width = bgW * dpr;
+          bgCanvas.height = bgH * dpr;
+          bgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resizeBg();
+        window.addEventListener('resize', resizeBg);
+
+        for (var k = 0; k < 36; k++) {
+          bgParticles.push({
+            x: Math.random() * bgW,
+            y: Math.random() * bgH,
+            vx: (Math.random() - 0.5) * 0.4,
+            vy: (Math.random() - 0.5) * 0.4,
+            driftX: (Math.random() - 0.5) * 0.3,
+            driftY: (Math.random() - 0.5) * 0.3,
+            r: 1.3 + Math.random() * 1.8,
+            idx: k,
+            alpha: 0.35 + Math.random() * 0.4
+          });
+        }
+
+        window.addEventListener('pointermove', function (e) {
+          pointer.x = e.clientX;
+          pointer.y = e.clientY;
+          pointer.active = true;
+          pointer.hovering = !!(e.target && e.target.closest && e.target.closest('article, a, button'));
+        });
+        document.addEventListener('pointerleave', function () {
+          pointer.active = false;
+          pointer.hovering = false;
+        });
+
+        function renderBgParticles() {
+          bgCtx.clearRect(0, 0, bgW, bgH);
+          var repelRadius = pointer.hovering ? 150 : 120;
+          var speedBoost = pointer.hovering ? 2.5 : 2.0;
+          for (var i = 0; i < bgParticles.length; i++) {
+            var pt = bgParticles[i];
+            var nearCursor = false;
+            if (!reduced) {
+              if (pointer.active) {
+                var dx = pt.x - pointer.x;
+                var dy = pt.y - pointer.y;
+                var dist = Math.hypot(dx, dy);
+                if (dist > 0 && dist < repelRadius) {
+                  nearCursor = true;
+                  var force = (1 - dist / repelRadius) * speedBoost;
+                  pt.vx += (dx / dist) * force;
+                  pt.vy += (dy / dist) * force;
+                }
+              }
+              pt.vx = pt.vx * 0.92 + pt.driftX * 0.08;
+              pt.vy = pt.vy * 0.92 + pt.driftY * 0.08;
+              pt.x += pt.vx;
+              pt.y += pt.vy;
+              if (pt.x < -10) pt.x = bgW + 10;
+              if (pt.x > bgW + 10) pt.x = -10;
+              if (pt.y < -10) pt.y = bgH + 10;
+              if (pt.y > bgH + 10) pt.y = -10;
+            }
+            bgCtx.globalAlpha = nearCursor && pointer.hovering ? Math.min(1, pt.alpha + 0.35) : pt.alpha;
+            bgCtx.fillStyle = nearCursor && pointer.hovering ? (pt.idx % 2 === 0 ? '#FF3D8B' : '#D4FF00') : bgColors[pt.idx % bgColors.length];
+            bgCtx.beginPath();
+            bgCtx.arc(pt.x, pt.y, nearCursor && pointer.hovering ? pt.r * 1.4 : pt.r, 0, Math.PI * 2);
+            bgCtx.fill();
+          }
+          bgCtx.globalAlpha = 1;
+          if (!reduced) requestAnimationFrame(renderBgParticles);
+        }
+        renderBgParticles();
+      }
+    })();
+  </script>
+
+
+</body></html>

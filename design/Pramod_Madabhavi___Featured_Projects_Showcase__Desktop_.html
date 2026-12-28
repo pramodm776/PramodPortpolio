@@ -1,0 +1,656 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pramod Madabhavi — Featured Projects Showcase</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="42e92723b2b18345===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#07070A',
+        'on-surface': '#FAFAFA',
+        'surface-container': '#101016',
+        'on-surface-container': '#FAFAFA',
+        'surface-container-high': '#171721',
+        'on-surface-container-high': '#FAFAFA',
+        'surface-container-lowest': '#040406',
+        'on-surface-container-lowest': '#FAFAFA',
+        'on-surface-variant': '#A3A3B2',
+        'outline': '#2A2A3B',
+        'outline-variant': '#1B1B28',
+        'accent-purple': '#B84DFF',
+        'on-accent-purple': '#07070A',
+        'accent-purple-deep': '#7E22CE',
+        'on-accent-purple-deep': '#FAF5FF',
+        'accent-purple-container': '#2A0845',
+        'on-accent-purple-container': '#F0D9FF',
+        'electric-blue': '#FF3D8B',
+        'on-electric-blue': '#07070A',
+        'electric-blue-container': '#4A0423',
+        'on-electric-blue-container': '#FFD6E7',
+        'cyan': '#D4FF00',
+        'on-cyan': '#07070A',
+        'cyan-container': '#263000',
+        'on-cyan-container': '#ECFF80',
+        'success': '#10B981',
+        'on-success': '#07070A',
+        'warning': '#F59E0B',
+        'on-warning': '#07070A',
+        'error': '#FF5449',
+        'on-error': '#07070A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '96px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'interactive-hover': '150ms',
+        'panel-reveal': '450ms',
+        'nav-transition': '250ms',
+      },
+      transitionDelay: {
+        'interactive-hover': '0ms',
+        'panel-reveal': '0ms',
+        'nav-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'interactive-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'panel-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'nav-transition': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .lab-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(42, 42, 59, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(42, 42, 59, 0.25) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .project-3d-card {
+      transform-style: preserve-3d;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+      will-change: transform;
+    }
+    .project-3d-card:hover {
+      box-shadow: 0 24px 60px -18px rgba(184, 77, 255, 0.28), 0 0 28px -8px rgba(212, 255, 0, 0.16);
+    }
+    .project-3d-media {
+      transform: translateZ(0);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .project-3d-card:hover .project-3d-media {
+      transform: translateZ(26px) scale(1.015);
+      box-shadow: 0 18px 40px -12px rgba(7, 7, 10, 0.85);
+    }
+    .project-3d-badge {
+      transform: translateZ(36px);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .zenz-glare {
+      background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgba(212, 255, 0, 0.13), rgba(184, 77, 255, 0.08) 38%, transparent 72%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .project-3d-card:hover .zenz-glare {
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent-purple selection:text-on-accent-purple overflow-x-hidden">
+  <!-- Global Interactive Cursor-Reactive Particle Field -->
+  <canvas id="global-bg-particles" class="fixed inset-0 w-full h-full block pointer-events-none z-0" aria-hidden="true"></canvas>
+
+  <!-- Floating Navigation Bar (Shell Parity) -->
+  <header class="fixed top-md left-0 right-0 z-40 px-xl">
+    <nav aria-label="Primary Navigation" class="max-w-7xl mx-auto flex items-center justify-between px-lg py-sm rounded-full bg-surface-container/85 backdrop-blur-md border border-outline">
+      <a href="../portfolio-desktop/PortfolioDesktop.html#home" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan rounded-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-cyan"></span>
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-tight">PRAMOD.M</span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-md">
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#home" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">Home</span></a></li>
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#about" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">About</span></a></li>
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#skills" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">Skills</span></a></li>
+        <li><a href="#showcase" aria-current="page" class="font-body text-body-sm text-cyan transition-colors duration-interactive-hover px-xs py-xs"><span data-design-text-token="body-sm">Projects</span></a></li>
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#experience" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">Experience</span></a></li>
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#education" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">Education</span></a></li>
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#certifications" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">Certifications</span></a></li>
+        <li><a href="../portfolio-desktop/PortfolioDesktop.html#contact" class="font-body text-body-sm text-on-surface-variant transition-colors duration-interactive-hover hover:text-on-surface px-xs py-xs"><span data-design-text-token="body-sm">Contact</span></a></li>
+      </ul>
+
+      <div class="flex items-center gap-sm">
+        <a href="mailto:pramodmadabhavi1418@gmail.com?subject=Resume%20Request%20-%20Pramod%20Madabhavi" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-xs px-md py-xs rounded-full bg-surface-container-high text-on-surface-container-high border border-outline font-body text-label-lg transition duration-interactive-hover ease-interactive-hover hover:border-cyan hover:text-cyan">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">description</span>
+          <span data-design-text-token="label-lg">Resume</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="showcase" class="relative z-10 min-h-screen lab-grid-bg pt-3xl pb-section px-xl">
+    <div class="max-w-7xl mx-auto flex flex-col gap-2xl pt-xl">
+
+      <!-- Showcase Hero Header & Category Filters -->
+      <section class="flex flex-col gap-lg pb-xl border-b border-outline-variant">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-lg">
+          <div class="flex flex-col gap-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-cyan uppercase">SELECTED ENGINEERING // CASE STUDIES</span>
+            <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance">
+              Things I&#39;ve <span class="bg-gradient-to-r from-accent-purple via-electric-blue to-cyan bg-clip-text text-transparent">Built.</span>
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Production-minded AI systems, retrieval-augmented pipelines, and predictive machine learning applications engineered from scratch.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-lg p-md rounded-lg bg-surface-container border border-outline shrink-0">
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-display text-headline-md text-cyan tabular-nums">04</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Builds</span>
+            </div>
+            <div class="w-px h-8 bg-outline-variant"></div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-display text-headline-md text-electric-blue tabular-nums">96.67%</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Peak Hit@5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Filter Chips -->
+        <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Filter projects by domain">
+          <button type="button" data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="true" class="filter-chip inline-flex items-center gap-xs px-md py-xs rounded-full bg-accent-purple text-on-accent-purple border border-accent-purple font-label text-label-md transition duration-interactive-hover">
+            <span data-design-text-token="label-md">All Projects</span>
+          </button>
+          <button type="button" data-filter="rag" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-md transition duration-interactive-hover hover:border-cyan hover:text-cyan">
+            <span data-design-text-token="label-md">RAG &amp; LLMs</span>
+          </button>
+          <button type="button" data-filter="agentic" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-md transition duration-interactive-hover hover:border-electric-blue hover:text-electric-blue">
+            <span data-design-text-token="label-md">Agentic AI</span>
+          </button>
+          <button type="button" data-filter="ml" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-md transition duration-interactive-hover hover:border-cyan hover:text-cyan">
+            <span data-design-text-token="label-md">Machine Learning</span>
+          </button>
+          <button type="button" data-filter="progress" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface-container-high text-on-surface border border-outline font-label text-label-md transition duration-interactive-hover hover:border-cyan hover:text-cyan">
+            <span data-design-text-token="label-md">In Progress</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- CASE STUDY 01 — EARNINGSIQ -->
+      <article data-category="rag" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-item project-3d-card group relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-xl p-xl rounded-xl bg-surface-container/90 backdrop-blur-md border border-outline hover:border-accent-purple">
+        <div class="zenz-glare pointer-events-none absolute inset-0 z-0"></div>
+        <div class="relative z-10 lg:col-span-6 flex flex-col gap-md">
+          <div class="project-3d-media relative rounded-lg overflow-hidden border border-outline bg-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQkVsjfsbpWgl27WvaVTkuT2WQMs_jT5W1uBCJM6A2eKf0w9gI9kyxVcitqCqIB75Mx1_bC284MvmbbehYEr5euQi1M88ckQDcoNKg1s9_x1fzAT1TEG2FWlFwx82yJClg8xFH7vG_tZuKVhMGZune4xudHMqETKSV6s7gjcoKC2qybnaeqgUwHAbmkY4VNrgb6FkD2Mawagw5cI8BhGrnTntmydmdCqQOzOaxA4NQ21R_XbTO2hDE2qiu0w" alt="EarningsIQ RAG financial analyzer interface preview" class="w-full aspect-video object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-stitch-original-src="da8b9070f4fbfcef===../../images/earningsiq_preview.jpg">
+            <div class="project-3d-badge pointer-events-none absolute top-sm left-sm px-sm py-xs rounded-full bg-surface-container/85 backdrop-blur-md border border-cyan/50 flex items-center gap-xs">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">BUILD 01 // RAG 3D</span>
+            </div>
+          </div>
+
+          <!-- Pipeline Architecture Strip -->
+          <div class="p-md rounded-lg bg-surface border border-outline flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">Retrieval Pipeline Architecture</span>
+            <div class="flex flex-wrap items-center gap-xs font-label text-label-sm text-on-surface-variant">
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">PDF Ingestion</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">Page-Aware Chunking</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">FAISS Vector Search</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-accent-purple-container text-on-accent-purple-container">Gemini Grounded Citations</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col justify-between gap-lg">
+          <div class="flex flex-col gap-md">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-cyan">PROJECT 01 // RAG | LLMs | AI Application</span>
+              <span data-design-text-token="label-sm" class="px-md py-xs rounded-full bg-cyan-container text-on-cyan-container font-label text-label-sm tabular-nums">96.67% Hit Rate@5 · 0.86 MRR@5</span>
+            </div>
+
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-container">EarningsIQ — AI-Powered Earnings Call Analyzer</h2>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              An end-to-end Retrieval-Augmented Generation application that allows users to ask questions about financial earnings call PDFs and receive context-grounded answers with company, quarter, and page-level citations.
+            </p>
+
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-xs font-body text-body-sm text-on-surface-variant">
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>PDF ingestion and preprocessing</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Page-aware text chunking</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Sentence Transformers embeddings</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>FAISS vector search</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Company and quarter filtering</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Gemini API integration</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Source-grounded answers</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>SHA-256 duplicate detection</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Exponential-backoff API retries</span></li>
+            </ul>
+
+            <div class="flex flex-wrap gap-xs pt-xs">
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Python</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">FastAPI</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">FAISS</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Sentence Transformers</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Gemini API</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">AWS</span>
+            </div>
+          </div>
+
+          <footer class="flex flex-wrap items-center gap-md pt-md border-t border-outline-variant">
+            <a href="../portfolio-desktop/PortfolioDesktop.html#contact" class="inline-flex items-center gap-xs px-lg py-sm rounded-DEFAULT bg-accent-purple text-on-accent-purple font-body text-label-lg transition duration-interactive-hover hover:bg-cyan hover:text-on-cyan">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              <span data-design-text-token="label-lg">Live Demo</span>
+            </a>
+            <a href="https://github.com/pramodm776" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-sm rounded-DEFAULT bg-surface-container-high text-on-surface border border-outline font-body text-label-lg transition duration-interactive-hover hover:border-cyan hover:text-cyan">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+              <span data-design-text-token="label-lg">GitHub</span>
+            </a>
+          </footer>
+        </div>
+      </article>
+
+      <!-- CASE STUDY 02 — SKILLPATH AI -->
+      <article data-category="agentic" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-item project-3d-card group relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-xl p-xl rounded-xl bg-surface-container/90 backdrop-blur-md border border-outline hover:border-electric-blue">
+        <div class="zenz-glare pointer-events-none absolute inset-0 z-0"></div>
+        <div class="relative z-10 lg:col-span-6 lg:order-2 flex flex-col gap-md">
+          <div class="project-3d-media relative rounded-lg overflow-hidden border border-outline bg-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdMgqvDW3aI1dq9IWHAhSj9pHMSv4BeZYyg-YYXtLoKNMShRMKiC5YY7_9cHmXf2YGtosiLALVcyHMmwaIS6OGyrTcE0KIJuk8yDO8UJZJNcCJOwL15fskIS5YHXPvtQobJ_yo5twLuIWgf03Q52lwXr4en7Ix3-i_4G4y6rp5CQN9e77DMWpUnoErrhOtITQ-9EYAs-okNQFveUj662uKuRPYnDhHVYtmNiphzMIdTD3yqPN5PNEWy5F8" alt="SkillPath AI GitHub repository skill gap graph preview" class="w-full aspect-video object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-stitch-original-src="380d6c865790fff8===../../images/skillpath_preview.jpg">
+            <div class="project-3d-badge pointer-events-none absolute top-sm left-sm px-sm py-xs rounded-full bg-surface-container/85 backdrop-blur-md border border-electric-blue/50 flex items-center gap-xs">
+              <span class="w-1.5 h-1.5 rounded-full bg-electric-blue animate-pulse"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-blue uppercase">BUILD 02 // AGENTIC 3D</span>
+            </div>
+          </div>
+
+          <div class="p-md rounded-lg bg-surface border border-outline flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-electric-blue uppercase">Evidence Verification Flow</span>
+            <div class="flex flex-wrap items-center gap-xs font-label text-label-sm text-on-surface-variant">
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">JD Skill Extraction</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">GitHub REST API</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">Commit Analysis</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-electric-blue-container text-on-electric-blue-container">SQLite Reassessment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 lg:order-1 flex flex-col justify-between gap-lg">
+          <div class="flex flex-col gap-md">
+            <div class="flex flex-wrap items-center justify-between gap-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-electric-blue">PROJECT 02 // Agentic AI | LLM Applications | Career Technology</span>
+              <span data-design-text-token="label-sm" class="px-md py-xs rounded-full bg-electric-blue-container text-on-electric-blue-container font-label text-label-sm">Runner-Up — Kurukshetra Hackathon</span>
+            </div>
+
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-container">SkillPath AI — Evidence-Based Skill Gap Analyzer</h2>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              A platform that compares job descriptions with evidence from GitHub repositories to identify missing technical skills and recommend personalized learning priorities.
+            </p>
+
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-xs font-body text-body-sm text-on-surface-variant">
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-electric-blue shrink-0"></span><span>Job description skill extraction</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-electric-blue shrink-0"></span><span>GitHub REST API integration</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-electric-blue shrink-0"></span><span>Repository and commit analysis</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-electric-blue shrink-0"></span><span>Evidence-based skill gap identification</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-electric-blue shrink-0"></span><span>SQLite assessment tracking</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-electric-blue shrink-0"></span><span>Reassessment after new commits</span></li>
+            </ul>
+
+            <div class="flex flex-wrap gap-xs pt-xs">
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Python</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">FastAPI</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">SQLite</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">LLM APIs</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">GitHub REST API</span>
+            </div>
+          </div>
+
+          <footer class="flex flex-wrap items-center gap-md pt-md border-t border-outline-variant">
+            <a href="https://github.com/pramodm776" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs px-lg py-sm rounded-DEFAULT bg-surface-container-high text-on-surface border border-outline font-body text-label-lg transition duration-interactive-hover hover:border-electric-blue hover:text-electric-blue">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+              <span data-design-text-token="label-lg">GitHub</span>
+            </a>
+          </footer>
+        </div>
+      </article>
+
+      <!-- CASE STUDY 03 — FOREST FIRE RISK PREDICTOR -->
+      <article data-category="ml" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-item project-3d-card group relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-xl p-xl rounded-xl bg-surface-container/90 backdrop-blur-md border border-outline hover:border-cyan">
+        <div class="zenz-glare pointer-events-none absolute inset-0 z-0"></div>
+        <div class="relative z-10 lg:col-span-6 flex flex-col gap-md">
+          <div class="project-3d-media relative rounded-lg overflow-hidden border border-outline bg-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOhIBGp8augAljaEk-vFxoT-PCPZDxOvPEcCgety4n8xQHkY2RqrhiM1c_UeQJ5CqkdddGLXwKSjCJCAFJuijApmj_Mz46QQxCHo2N3OQVg1ftF3R4PaFMqLm3wvy9yeKMwTiiLJK5uIFSq-sTinFi6drPzvZwL7STQDvNkC1FGp157sTGwIHqAQRQJOCfUHlAhnjhgLTa0bwl4P0nVD8K3U0DM1WUNZzx1sB437AvuGlA_Jznysl0HEOThQ" alt="Forest Fire Risk Predictor topographic telemetry visualization" class="w-full aspect-video object-cover transition-transform duration-500 ease-out group-hover:scale-105" data-stitch-original-src="4e7068ca4c731e39===../../images/forestfire_preview.jpg">
+            <div class="project-3d-badge pointer-events-none absolute top-sm left-sm px-sm py-xs rounded-full bg-surface-container/85 backdrop-blur-md border border-cyan/50 flex items-center gap-xs">
+              <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">BUILD 03 // ML 3D</span>
+            </div>
+          </div>
+
+          <div class="p-md rounded-lg bg-surface border border-outline flex flex-col gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan uppercase">Predictive Modeling Pipeline</span>
+            <div class="flex flex-wrap items-center gap-xs font-label text-label-sm text-on-surface-variant">
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">9 Env. Features</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">StandardScaler</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-surface-container-high text-on-surface">Ridge Regression</span>
+              <span aria-hidden="true">→</span>
+              <span class="px-sm py-xs rounded-sm bg-cyan-container text-on-cyan-container">Flask Risk Score</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative z-10 lg:col-span-6 flex flex-col justify-between gap-lg">
+          <div class="flex flex-col gap-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-cyan">PROJECT 03 // Machine Learning | Predictive Analytics</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-container">Forest Fire Risk Predictor</h2>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              A machine learning web application that predicts forest fire risk using environmental parameters and a trained Ridge Regression model.
+            </p>
+
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-xs font-body text-body-sm text-on-surface-variant">
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Exploratory data analysis</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Feature engineering</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Ridge Regression</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>StandardScaler preprocessing</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Nine environmental input parameters</span></li>
+              <li class="flex items-center gap-xs"><span class="w-1.5 h-1.5 rounded-full bg-cyan shrink-0"></span><span>Flask-based prediction interface</span></li>
+            </ul>
+
+            <div class="flex flex-wrap gap-xs pt-xs">
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Python</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Flask</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Scikit-learn</span>
+              <span class="px-sm py-xs rounded-full bg-surface-container-high border border-outline font-label text-label-sm text-on-surface">Pandas</span>
+            </div>
+          </div>
+
+          <footer class="flex flex-wrap items-center gap-md pt-md border-t border-outline-variant">
+            <a href="../portfolio-desktop/PortfolioDesktop.html#contact" class="inline-flex items-center gap-xs px-lg py-sm rounded-DEFAULT bg-accent-purple text-on-accent-purple font-body text-label-lg transition duration-interactive-hover hover:bg-cyan hover:text-on-cyan">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              <span data-design-text-token="label-lg">Live Demo</span>
+            </a>
+          </footer>
+        </div>
+      </article>
+
+      <!-- CASE STUDY 04 — GOURMET (In Progress Blueprint Placeholder) -->
+      <article data-category="progress" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-item project-3d-card group relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-xl p-xl rounded-xl bg-surface-container-lowest/90 backdrop-blur-md border border-dashed border-outline hover:border-cyan/60">
+        <div class="zenz-glare pointer-events-none absolute inset-0 z-0"></div>
+        <div class="relative z-10 lg:col-span-5 project-3d-media rounded-lg border border-dashed border-outline bg-surface-container/40 flex flex-col items-center justify-center p-xl min-h-48 text-center gap-sm">
+          <span class="material-symbols-outlined text-display-lg text-on-surface-variant" aria-hidden="true">architecture</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">[Screenshots / Visual Preview — Editable Placeholder]</span>
+        </div>
+        <div class="relative z-10 lg:col-span-7 flex flex-col justify-center gap-md">
+          <div class="flex flex-wrap items-center justify-between gap-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">PROJECT 04 // Current Project | Development in Progress</span>
+            <span data-design-text-token="label-sm" class="px-md py-xs rounded-full bg-cyan-container text-on-cyan-container border border-cyan/50 font-label text-label-sm">In Progress</span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Gourmet — Currently in Development</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            [Project description placeholder — add actual scope, architecture, and problem statement once ready.]
+          </p>
+          <div class="flex flex-wrap items-center gap-sm">
+            <span class="px-md py-xs rounded-full bg-surface-container border border-dashed border-outline font-label text-label-sm text-on-surface-variant">[Tech Stack — Editable Placeholder]</span>
+            <span class="px-md py-xs rounded-full bg-surface-container border border-dashed border-outline font-label text-label-sm text-on-surface-variant">[GitHub URL — Editable Placeholder]</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer (Shell Parity) -->
+  <footer class="relative z-10 py-xl px-xl border-t border-outline-variant bg-surface-container-lowest">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-md text-center sm:text-left">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Designed &amp; Built by Pramod Madabhavi</span>
+      <span data-design-text-token="label-md" class="font-label text-label-md text-cyan">Building Intelligence. Creating What&#39;s Next.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var items = document.querySelectorAll('.project-item');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.classList.remove('bg-surface-container-high', 'text-on-surface', 'border-outline');
+              c.classList.add('bg-accent-purple', 'text-on-accent-purple', 'border-accent-purple');
+            } else {
+              c.classList.remove('bg-accent-purple', 'text-on-accent-purple', 'border-accent-purple');
+              c.classList.add('bg-surface-container-high', 'text-on-surface', 'border-outline');
+            }
+          });
+          items.forEach(function (item) {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.removeAttribute('hidden');
+            } else {
+              item.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Global Interactive Cursor & Hover-Reactive Background Particles
+      var bgCanvas = document.getElementById('global-bg-particles');
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (bgCanvas) {
+        var bgCtx = bgCanvas.getContext('2d');
+        var bgW = window.innerWidth || 1280;
+        var bgH = window.innerHeight || 720;
+        var pointer = { x: -9999, y: -9999, active: false, hovering: false };
+        var bgColors = ['#B84DFF', '#D4FF00', '#FF3D8B', '#A3A3B2'];
+        var bgParticles = [];
+
+        function resizeBg() {
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          bgW = Math.max(320, window.innerWidth || 1280);
+          bgH = Math.max(480, window.innerHeight || 720);
+          bgCanvas.width = bgW * dpr;
+          bgCanvas.height = bgH * dpr;
+          bgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resizeBg();
+        window.addEventListener('resize', resizeBg);
+
+        for (var k = 0; k < 64; k++) {
+          bgParticles.push({
+            x: Math.random() * bgW,
+            y: Math.random() * bgH,
+            vx: (Math.random() - 0.5) * 0.45,
+            vy: (Math.random() - 0.5) * 0.45,
+            driftX: (Math.random() - 0.5) * 0.35,
+            driftY: (Math.random() - 0.5) * 0.35,
+            r: 1.4 + Math.random() * 2.1,
+            idx: k,
+            alpha: 0.35 + Math.random() * 0.45
+          });
+        }
+
+        window.addEventListener('pointermove', function (e) {
+          pointer.x = e.clientX;
+          pointer.y = e.clientY;
+          pointer.active = true;
+          pointer.hovering = !!(e.target && e.target.closest && e.target.closest('article, a, button'));
+        });
+        document.addEventListener('pointerleave', function () {
+          pointer.active = false;
+          pointer.hovering = false;
+        });
+
+        function renderBgParticles() {
+          bgCtx.clearRect(0, 0, bgW, bgH);
+          if (pointer.active && !reducedMotion) {
+            var glowRadius = pointer.hovering ? 220 : 170;
+            var cursorGlow = bgCtx.createRadialGradient(pointer.x, pointer.y, 0, pointer.x, pointer.y, glowRadius);
+            if (pointer.hovering) {
+              cursorGlow.addColorStop(0, 'rgba(255, 61, 139, 0.18)');
+              cursorGlow.addColorStop(0.5, 'rgba(212, 255, 0, 0.09)');
+              cursorGlow.addColorStop(1, 'rgba(7, 7, 10, 0)');
+            } else {
+              cursorGlow.addColorStop(0, 'rgba(212, 255, 0, 0.12)');
+              cursorGlow.addColorStop(0.5, 'rgba(184, 77, 255, 0.06)');
+              cursorGlow.addColorStop(1, 'rgba(7, 7, 10, 0)');
+            }
+            bgCtx.fillStyle = cursorGlow;
+            bgCtx.fillRect(0, 0, bgW, bgH);
+          }
+
+          var repelRadius = pointer.hovering ? 185 : 150;
+          var speedBoost = pointer.hovering ? 2.8 : 2.1;
+          for (var i = 0; i < bgParticles.length; i++) {
+            var pt = bgParticles[i];
+            var nearCursor = false;
+            if (!reducedMotion) {
+              if (pointer.active) {
+                var dx = pt.x - pointer.x;
+                var dy = pt.y - pointer.y;
+                var dist = Math.hypot(dx, dy);
+                if (dist > 0 && dist < repelRadius) {
+                  nearCursor = true;
+                  var force = (1 - dist / repelRadius) * speedBoost;
+                  pt.vx += (dx / dist) * force;
+                  pt.vy += (dy / dist) * force;
+                }
+              }
+              pt.vx = pt.vx * 0.92 + pt.driftX * 0.08;
+              pt.vy = pt.vy * 0.92 + pt.driftY * 0.08;
+              pt.x += pt.vx;
+              pt.y += pt.vy;
+              if (pt.x < -10) pt.x = bgW + 10;
+              if (pt.x > bgW + 10) pt.x = -10;
+              if (pt.y < -10) pt.y = bgH + 10;
+              if (pt.y > bgH + 10) pt.y = -10;
+            }
+            for (var j = i + 1; j < bgParticles.length; j++) {
+              var other = bgParticles[j];
+              var ldist = Math.hypot(pt.x - other.x, pt.y - other.y);
+              var maxLink = pointer.hovering && nearCursor ? 140 : 115;
+              if (ldist < maxLink) {
+                bgCtx.globalAlpha = (1 - ldist / maxLink) * (pointer.hovering && nearCursor ? 0.34 : 0.18);
+                bgCtx.strokeStyle = pointer.hovering && nearCursor ? '#D4FF00' : '#B84DFF';
+                bgCtx.lineWidth = pointer.hovering && nearCursor ? 1.15 : 0.8;
+                bgCtx.beginPath();
+                bgCtx.moveTo(pt.x, pt.y);
+                bgCtx.lineTo(other.x, other.y);
+                bgCtx.stroke();
+              }
+            }
+            bgCtx.globalAlpha = nearCursor && pointer.hovering ? Math.min(1, pt.alpha + 0.35) : pt.alpha;
+            bgCtx.fillStyle = nearCursor && pointer.hovering ? (pt.idx % 2 === 0 ? '#FF3D8B' : '#D4FF00') : bgColors[pt.idx % bgColors.length];
+            bgCtx.beginPath();
+            bgCtx.arc(pt.x, pt.y, nearCursor && pointer.hovering ? pt.r * 1.45 : pt.r, 0, Math.PI * 2);
+            bgCtx.fill();
+          }
+          bgCtx.globalAlpha = 1;
+          if (!reducedMotion) requestAnimationFrame(renderBgParticles);
+        }
+        renderBgParticles();
+      }
+
+      // 3D Zenz Project Card Tilt + Spotlight Glare
+      var tiltCards = document.querySelectorAll('.project-3d-card');
+      if (!reducedMotion && tiltCards.length) {
+        tiltCards.forEach(function (card) {
+          card.addEventListener('pointermove', function (e) {
+            var rect = card.getBoundingClientRect();
+            var x = e.clientX - rect.left;
+            var y = e.clientY - rect.top;
+            var px = (x / rect.width) - 0.5;
+            var py = (y / rect.height) - 0.5;
+            var rx = (-py * 7).toFixed(2);
+            var ry = (px * 7).toFixed(2);
+            card.style.setProperty('--mx', x.toFixed(1) + 'px');
+            card.style.setProperty('--my', y.toFixed(1) + 'px');
+            card.style.transform = 'perspective(1100px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-4px)';
+          });
+          card.addEventListener('pointerleave', function () {
+            card.style.transform = 'perspective(1100px) rotateX(0deg) rotateY(0deg) translateY(0)';
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
